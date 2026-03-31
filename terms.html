@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Qorina Leaf Serenity | Terms of Service · Gardening with Integrity</title>
+  <!-- Google Fonts & Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #FDF8EC;  /* soft cream, warm earth */
+      font-family: 'Inter', sans-serif;
+      color: #3E2A1F;
+      line-height: 1.55;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --bark: #5C3E2B;
+      --deepsoil: #3E2A1F;
+      --goldenrod: #E9B35F;
+      --honey: #F4C542;
+      --wheat: #F9E2A1;
+      --sand: #F1E2C9;
+      --cream-light: #FFF9EF;
+      --shadow-sm: 0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.02);
+    }
+
+    h1, h2, h3, h4, .logo, .nav-links a {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Header & Navigation (matches main site) */
+    header {
+      background: #FFF6E5;
+      border-bottom: 2px solid #EFD9B0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 18px 0;
+    }
+
+    .logo a {
+      text-decoration: none;
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: var(--deepsoil);
+      letter-spacing: -0.5px;
+    }
+    .logo span {
+      color: var(--goldenrod);
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #5C3E2B;
+      transition: 0.2s;
+      font-size: 1.05rem;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: #C97E2A;
+      border-bottom: 2px solid #E9B35F;
+    }
+
+    /* page title area */
+    .page-header {
+      background: linear-gradient(107deg, #F7E9CF 0%, #FEF3DF 100%);
+      padding: 3rem 0 2.5rem;
+      border-bottom: 1px solid #F0DEB4;
+    }
+    .page-header h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: #3A2A1C;
+      margin-bottom: 0.5rem;
+    }
+    .page-header p {
+      font-size: 1.1rem;
+      color: #5A3E2A;
+      max-width: 800px;
+    }
+
+    /* legal content styling */
+    .legal-card {
+      background: #FFFDF7;
+      border-radius: 32px;
+      padding: 2.5rem;
+      margin: 2.5rem 0;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #F0E0C0;
+    }
+    .legal-card h2 {
+      font-size: 1.9rem;
+      margin-top: 1.8rem;
+      margin-bottom: 1rem;
+      color: #4C351F;
+      border-left: 5px solid #E9B35F;
+      padding-left: 1rem;
+    }
+    .legal-card h2:first-of-type {
+      margin-top: 0;
+    }
+    .legal-card h3 {
+      font-size: 1.4rem;
+      margin: 1.5rem 0 0.75rem;
+      color: #5C3E2B;
+      font-weight: 600;
+    }
+    .legal-card p, .legal-card li {
+      color: #4E3A28;
+      margin-bottom: 1rem;
+      line-height: 1.6;
+    }
+    .legal-card ul, .legal-card ol {
+      margin: 1rem 0 1.2rem 2rem;
+    }
+    .legal-card li {
+      margin-bottom: 0.5rem;
+    }
+    .legal-card a {
+      color: #C97E2A;
+      text-decoration: underline;
+      font-weight: 500;
+    }
+    .legal-card a:hover {
+      color: #9B5E1F;
+    }
+    .highlight-box {
+      background: #FEF5E8;
+      border-left: 6px solid #E9B35F;
+      padding: 1.5rem;
+      border-radius: 24px;
+      margin: 1.8rem 0;
+    }
+    .last-updated {
+      font-size: 0.9rem;
+      color: #7A6248;
+      border-top: 1px solid #EFDEBF;
+      padding-top: 1.5rem;
+      margin-top: 2rem;
+      text-align: right;
+      font-style: italic;
+    }
+
+    /* footer */
+    footer {
+      background: #2F241B;
+      color: #F8EAD8;
+      padding: 2.8rem 0 2rem;
+      margin-top: 2rem;
+      border-top: 5px solid #E9B35F;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .footer-info h4 {
+      font-size: 1.6rem;
+      margin-bottom: 0.5rem;
+      color: #F7D98C;
+    }
+    .footer-info p {
+      margin: 0.3rem 0;
+      font-size: 1rem;
+    }
+    .footer-info i {
+      margin-right: 8px;
+      color: #E9B35F;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 2rem;
+      margin-top: 1rem;
+      border-top: 1px solid #5A4532;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 760px) {
+      .navbar {
+        flex-direction: column;
+        gap: 1rem;
+      }
+      .page-header h1 {
+        font-size: 2rem;
+      }
+      .legal-card {
+        padding: 1.5rem;
+      }
+      .legal-card h2 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo"><a href="index.html">Qorina <span>Leaf Serenity</span></a></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html" class="active">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="page-header">
+    <div class="container">
+      <h1>Terms of Service</h1>
+      <p>Gardening with clarity, transparency & mutual respect — these terms cultivate trust between our sanctuary and your journey.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="legal-card">
+      <p style="font-size: 1.05rem;"><strong>Welcome to Qorina Leaf Serenity</strong> ( “we,” “us,” or “our”). By accessing or using our website (<a href="index.html">qorinaleafserenity.com</a>) and any related services, workshops, or digital content, you agree to be bound by these Terms of Service (“Terms”). If you do not agree, please do not use our site. These Terms reflect the ethos of slow gardening: honesty, stewardship, and reciprocity. </p>
+
+      <div class="highlight-box">
+        <i class="fas fa-leaf" style="color: #E9B35F; margin-right: 12px;"></i> 
+        <strong>Our promise:</strong> We handle your digital experience with the same care we give to heirloom seeds. Any interaction is meant to inspire, educate, and protect your rights as a grower and community member.
+      </div>
+
+      <h2>1. 🌿 Use of Our Website & Content</h2>
+      <p>All materials on this website — including articles, gardening guides, photographs, illustrations, video tutorials, and original writings — are protected by copyright and intellectual property laws. You may view, download, and print content for personal, non-commercial, educational use only (just like saving heirloom seeds for your own garden). You may not reproduce, distribute, modify, or commercially exploit any part of our content without prior written consent from Qorina Leaf Serenity. We encourage sharing with attribution: “Courtesy of Qorina Leaf Serenity.”</p>
+      <p>Our digital workshops, e-books, and courses are licensed for your individual use. Sharing access credentials violates our community spirit and may result in termination of access.</p>
+
+      <h2>2. 🌻 User Accounts & Community Conduct</h2>
+      <p>Certain features (like our members-only garden forum or course enrollment) may require account creation. You agree to provide accurate information and keep your login credentials confidential. You are responsible for all activity under your account. We reserve the right to suspend or terminate accounts that engage in harmful behavior, spam, harassment, or violation of these Terms.</p>
+      <p>Our digital garden is a welcoming space: we celebrate diversity, respect different growing zones and experiences, and expect kindness. Any form of hate speech, bullying, or disruptive behavior will not be tolerated.</p>
+
+      <h2>3. 🧑‍🌾 Workshops, Events & Product Sales</h2>
+      <p>From time to time, we offer in-person workshops at our sanctuary (142 Evergreen Meadow Lane) and virtual courses. Payments for workshops or physical goods (compost teas, herbal salves, seed collections) are processed securely. All sales are final on perishable items (seeds, plants) unless damaged during transit — please contact us within 7 days. For event cancellations: we provide full refunds if cancellation occurs 14 days prior; within 14 days we issue credit toward a future workshop (exceptions for emergencies). We aim to make regenerative education accessible; contact us directly if financial barriers exist.</p>
+      <p>Our physical products — from golden calendula balm to locally harvested seed packs — are crafted with organic, ethical practices. Descriptions are accurate to the best of our knowledge, but nature is wonderfully variable: germination rates depend on care and conditions. We guarantee seed viability for the current season.</p>
+
+      <h2>4. 🌱 Digital Gardening Library & Intellectual Property</h2>
+      <p>All downloadable resources (PDF guides, planting calendars, almanacs) remain the intellectual property of Qorina Leaf Serenity. You may not resell, repackage, or use our content to create competing educational materials. However, you’re encouraged to print worksheets for personal garden planning, share snippets on social media with credit, and gift single copies to fellow gardeners. Collaborative growing is in our roots.</p>
+
+      <h2>5. 🍂 Privacy & Data Collection</h2>
+      <p>Your privacy matters deeply. Our <a href="privacy.html">Privacy Policy</a> and <a href="cookies.html">Cookies Policy</a> explain how we collect, use, and safeguard your information. By using our website, you consent to such processing and warrant that all data provided is accurate. We never sell personal data to third parties — only trusted partners (e.g., payment processors, email newsletter) who help us run the sanctuary and keep our community rooted.</p>
+
+      <h2>6. 🐞 Third-Party Links & Resources</h2>
+      <p>Our website may contain links to independent organizations, seed suppliers, permaculture resources, or other gardening partners. We provide these for your convenience and education, but we do not endorse or assume responsibility for the content, practices, or policies of any third-party sites. Always review their terms before engaging.</p>
+
+      <h2>7. 🌾 Disclaimer of Warranties & Limitation of Liability</h2>
+      <p>Qorina Leaf Serenity provides gardening advice, tutorials, and general information based on years of hands-on experience and agroecological research. However, gardening outcomes vary due to climate, soil, and countless natural factors. We do not guarantee specific harvest results, plant survival, or medicinal outcomes from herbal suggestions. All content is for educational and inspirational purposes; consult a professional for medical or agricultural business decisions.</p>
+      <p>To the fullest extent permitted by law, Qorina Leaf Serenity (including its founders, employees, and volunteers) shall not be liable for any indirect, incidental, or consequential damages arising from your use of our site, products, or participation in events. Our total liability shall not exceed the amount paid by you, if any, for accessing our services. This does not affect your statutory rights.</p>
+
+      <div class="highlight-box">
+        <i class="fas fa-hand-holding-heart" style="color: #E9B35F; margin-right: 10px;"></i> 
+        <strong>Community over contract:</strong> While we outline these terms for legal clarity, we always prioritize honest communication. If an issue arises, reach out directly — we believe in resolving misunderstandings with grace, just like we tend to our compost piles.
+      </div>
+
+      <h2>8. 🌼 Indemnification</h2>
+      <p>You agree to indemnify and hold harmless Qorina Leaf Serenity and its team from any claims, damages, losses, liabilities, costs, or expenses (including attorney fees) arising out of your violation of these Terms, misuse of the website, or infringement of any third-party rights.</p>
+
+      <h2>9. 📜 Modifications to Terms</h2>
+      <p>As our sanctuary evolves and new digital offerings bloom, we may update these Terms from time to time. Any changes will be posted on this page with an updated “Last Revised” date. Continued use of our website after modifications constitutes acceptance of the revised Terms. Significant changes will be highlighted via email newsletter or website notice.</p>
+
+      <h2>10. 🧺 Governing Law & Dispute Resolution</h2>
+      <p>These Terms shall be governed by the laws of the State of California, without regard to conflict of law principles. Any dispute arising from these Terms or your use of our services shall be resolved through good-faith negotiations; if unresolved, through binding arbitration in Monterey County, California, unless otherwise agreed. Both parties waive the right to a jury trial or class action.</p>
+
+      <h2>11. 🕊️ Contact Us — Rooted Support</h2>
+      <p>If you have any questions about these Terms, or if you'd like to request permission for reprinting our content, please reach out to our stewardship team:</p>
+      <p><i class="fas fa-envelope" style="color: #C97E2A; width: 24px;"></i> <strong>Email:</strong> legal@qorinaleafserenity.com<br>
+      <i class="fas fa-map-marker-alt" style="color: #C97E2A;"></i> <strong>Post:</strong> Qorina Leaf Serenity, Attn: Terms & Ethics, 142 Evergreen Meadow Lane, Willow Dale, CA 93923<br>
+      <i class="fas fa-phone-alt"></i> <strong>Garden Helpline (also for account support):</strong> +1 (831) 277-9342 (Mon–Fri 10am–4pm PST)</p>
+
+      <div class="last-updated">
+        <i class="far fa-calendar-alt"></i> Last Revised: March 28, 2026 — version 2.1 (Golden Spring Edition)
+      </div>
+    </div>
+
+    <!-- Additional supplementary note: integrated transparency block -->
+    <div style="background: #F9EBD7; border-radius: 28px; padding: 1.5rem 2rem; margin: 1rem 0 3rem 0; text-align: center; border: 1px solid #EBD6AE;">
+      <i class="fas fa-seedling" style="color: #B47C2E; font-size: 1.8rem; margin-bottom: 0.5rem; display: inline-block;"></i>
+      <p style="font-weight: 500;">Our terms are designed with the same intention as a well-prepared garden bed: clarity, nutrients for growth, and respect for every participant. Thank you for being part of this regenerative community. 🌻</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <div class="footer-info">
+      <h4>Qorina Leaf Serenity</h4>
+      <p><i class="fas fa-map-pin"></i> 142 Evergreen Meadow Lane, Willow Dale, CA 93923</p>
+      <p><i class="fas fa-phone"></i> +1 (831) 277-9342</p>
+      <p><i class="fas fa-seedling"></i> Cultivating harmony since 2010</p>
+    </div>
+    <div>
+      <img src="https://picsum.photos/id/127/100/100" style="border-radius: 60px; width: 80px; height: 80px; object-fit: cover; border: 2px solid #E9B35F;" alt="leaf emblem">
+    </div>
+  </div>
+  <div class="copyright container">
+    <p>© 2025 Qorina Leaf Serenity — rooted in brown earth, blooming with golden wisdom. All content is unique and crafted for the love of gardening. These Terms of Service reflect our commitment to transparency.</p>
+  </div>
+</footer>
+</body>
+</html>

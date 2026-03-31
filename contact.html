@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Qorina Leaf Serenity | Reach Out — Gardening Community</title>
+  <!-- Google Fonts & Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #FDF8EC;
+      font-family: 'Inter', sans-serif;
+      color: #3E2A1F;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --bark: #5C3E2B;
+      --deepsoil: #3E2A1F;
+      --goldenrod: #E9B35F;
+      --honey: #F4C542;
+      --wheat: #F9E2A1;
+      --sand: #F1E2C9;
+      --cream-light: #FFF9EF;
+      --shadow-sm: 0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.02);
+    }
+
+    h1, h2, h3, .logo, .nav-links a {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Header & Navigation (mirroring index) */
+    header {
+      background: #FFF6E5;
+      border-bottom: 2px solid #EFD9B0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 18px 0;
+    }
+
+    .logo a {
+      text-decoration: none;
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: var(--deepsoil);
+      letter-spacing: -0.5px;
+    }
+    .logo span {
+      color: var(--goldenrod);
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #5C3E2B;
+      transition: 0.2s;
+      font-size: 1.05rem;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: #C97E2A;
+      border-bottom: 2px solid #E9B35F;
+    }
+
+    /* Page hero (soft) */
+    .page-hero {
+      background: linear-gradient(115deg, #F9EDD7 0%, #FEF5E6 100%);
+      padding: 3rem 0 2.5rem;
+      border-bottom: 1px solid #F0DEB4;
+    }
+    .page-hero h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: #3A2A1C;
+      margin-bottom: 0.8rem;
+    }
+    .page-hero p {
+      font-size: 1.2rem;
+      color: #5A3E2A;
+      max-width: 720px;
+    }
+
+    /* contact main grid */
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3rem;
+      margin: 3rem 0 4rem;
+    }
+    .contact-info {
+      flex: 1.2;
+      background: #FFFCF5;
+      border-radius: 32px;
+      padding: 2rem 2rem 2.5rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #F0E0C0;
+    }
+    .contact-form {
+      flex: 1.8;
+      background: #FFFCF5;
+      border-radius: 32px;
+      padding: 2rem 2rem 2.5rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #F0E0C0;
+    }
+    .info-card {
+      margin-bottom: 2rem;
+    }
+    .info-card i {
+      font-size: 1.8rem;
+      color: #D99E3E;
+      width: 48px;
+      display: inline-block;
+      vertical-align: middle;
+    }
+    .info-card h3 {
+      display: inline-block;
+      font-size: 1.5rem;
+      margin-left: 0.5rem;
+      font-weight: 600;
+      color: #4C351F;
+    }
+    .info-detail {
+      margin-top: 0.75rem;
+      margin-left: 48px;
+      color: #5F4A34;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    .info-detail p {
+      margin-bottom: 0.5rem;
+    }
+    .info-detail a {
+      color: #C2822E;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .info-detail a:hover {
+      text-decoration: underline;
+    }
+    .social-links {
+      margin-top: 2rem;
+      margin-left: 48px;
+      display: flex;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+    }
+    .social-links a {
+      background: #F7EAD9;
+      width: 42px;
+      height: 42px;
+      border-radius: 60px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #7B4A2A;
+      transition: 0.2s;
+      font-size: 1.4rem;
+      text-decoration: none;
+    }
+    .social-links a:hover {
+      background: #E9B35F;
+      color: #2F241B;
+      transform: translateY(-3px);
+    }
+
+    /* form styling */
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+    label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 0.5rem;
+      color: #4C351F;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 16px;
+      background: #FFFEF9;
+      border: 1px solid #E5D5B6;
+      border-radius: 28px;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      transition: 0.2s;
+      color: #2F241B;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: #E9B35F;
+      box-shadow: 0 0 0 3px rgba(233,179,95,0.2);
+    }
+    .btn-submit {
+      background: #D99E3E;
+      color: #2F241B;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 40px;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.2s;
+      width: auto;
+      display: inline-block;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+    .btn-submit:hover {
+      background: #C1862F;
+      color: white;
+      transform: translateY(-2px);
+    }
+    .note-text {
+      font-size: 0.8rem;
+      margin-top: 1rem;
+      color: #8B6946;
+    }
+
+    /* extra gardening touches */
+    .quote-block {
+      background: #FEF2E2;
+      border-left: 6px solid #E9B35F;
+      padding: 1.2rem 1.8rem;
+      border-radius: 24px;
+      margin: 2rem 0 0;
+    }
+    .quote-block p {
+      font-style: italic;
+      font-size: 0.95rem;
+      color: #4A3520;
+    }
+    .leaf-decoration {
+      text-align: center;
+      margin-top: 1.2rem;
+      color: #D9AE6A;
+    }
+
+    /* footer same as original */
+    footer {
+      background: #2F241B;
+      color: #F8EAD8;
+      padding: 2.8rem 0 2rem;
+      margin-top: 2rem;
+      border-top: 5px solid #E9B35F;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .footer-info h4 {
+      font-size: 1.6rem;
+      margin-bottom: 0.5rem;
+      color: #F7D98C;
+    }
+    .footer-info p {
+      margin: 0.3rem 0;
+      font-size: 1rem;
+    }
+    .footer-info i {
+      margin-right: 8px;
+      color: #E9B35F;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 2rem;
+      margin-top: 1rem;
+      border-top: 1px solid #5A4532;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 760px) {
+      .navbar {
+        flex-direction: column;
+        gap: 1rem;
+      }
+      .page-hero h1 {
+        font-size: 2rem;
+      }
+      .contact-info, .contact-form {
+        flex: 1 1 100%;
+      }
+      .info-detail {
+        margin-left: 0;
+      }
+      .social-links {
+        margin-left: 0;
+      }
+      .info-card i {
+        width: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo"><a href="#">Qorina <span>Leaf Serenity</span></a></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- page header -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>🌼 Let’s Grow Together</h1>
+      <p>Have a question about soil building, permaculture design, or our workshops? Want to share your own garden story? Reach out — our rooted community is always here to welcome you.</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="contact-grid">
+      <!-- left column: contact details & earthy info -->
+      <div class="contact-info">
+        <div class="info-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <h3>Sanctuary Address</h3>
+          <div class="info-detail">
+            <p>Qorina Leaf Serenity Sanctuary<br>142 Evergreen Meadow Lane,<br>Willow Dale, CA 93923</p>
+            <p><i class="fas fa-leaf" style="font-size:0.8rem; margin-right:6px;"></i> Nestled among oak woodlands & edible hedgerows — visitors welcome by appointment or during open garden days (first Saturday each month).</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <i class="fas fa-phone-alt"></i>
+          <h3>Garden Helpline</h3>
+          <div class="info-detail">
+            <p><strong>+1 (831) 277-9342</strong><br>Mon–Sat: 9am – 5pm PST<br><span style="font-size:0.85rem;">Call for urgent plant queries, seed starting advice, or to schedule a private consultation.</span></p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <i class="fas fa-envelope"></i>
+          <h3>Digital Correspondence</h3>
+          <div class="info-detail">
+            <p><a href="mailto:hello@qorinaleafserenity.com">hello@qorinaleafserenity.com</a><br>For workshop bookings, collaborations, or general inquiries — we reply within 48 hours.</p>
+            <p><i class="fas fa-seedling"></i> <strong>Newsletter:</strong> Subscribe to receive monthly gardening almanac + seasonal wisdom.</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <i class="fab fa-pagelines"></i>
+          <h3>Follow The Bloom</h3>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <div class="quote-block">
+          <p>🌻 "The garden is a mirror of the heart — when we tend the earth with gentle hands, it reflects back abundance and peace. Write to us, visit, and become part of our living soil story." — Elena, Head Gardener</p>
+          <div class="leaf-decoration"><i class="fas fa-leaf"></i> <i class="fas fa-feather-alt"></i> <i class="fas fa-leaf"></i></div>
+        </div>
+      </div>
+
+      <!-- right column: contact form with gardening-specific fields -->
+      <div class="contact-form">
+        <h2 style="font-size: 1.8rem; margin-bottom: 0.25rem; color: #4C351F;">Send a Rooted Message</h2>
+        <p style="margin-bottom: 1.8rem; color:#6F4E33;">We’d love to hear from you — whether it’s a question about mulch, companion planting, or just to say hello.</p>
+        
+        <form action="#" method="post" id="contactForm">
+          <div class="form-group">
+            <label for="name"><i class="far fa-user" style="margin-right: 8px;"></i> Full Name *</label>
+            <input type="text" id="name" name="name" placeholder="e.g., Willow Green" required>
+          </div>
+          <div class="form-group">
+            <label for="email"><i class="far fa-envelope"></i> Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="hello@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="subject"><i class="far fa-comment-dots"></i> Subject</label>
+            <select id="subject" name="subject">
+              <option value="general">General inquiry</option>
+              <option value="workshop">Workshop / Course registration</option>
+              <option value="consultation">Garden design consultation</option>
+              <option value="seed">Seed saving & heirloom advice</option>
+              <option value="volunteer">Volunteer / Community</option>
+              <option value="other">Other earthy matters</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message"><i class="fas fa-pencil-alt"></i> Your Message *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your garden dreams, questions, or share a moment of inspiration from your own patch of soil..." required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="zone"><i class="fas fa-globe-americas"></i> Your USDA Hardiness Zone (optional)</label>
+            <input type="text" id="zone" name="zone" placeholder="e.g., 8b, 9a, 5b — helps us tailor advice">
+          </div>
+          <div>
+            <button type="submit" class="btn-submit"><i class="fas fa-seedling"></i> Plant This Message 🌿</button>
+          </div>
+          <p class="note-text"><i class="fas fa-shield-alt"></i> We respect your privacy and never share your data. By submitting, you agree to receive occasional gardening newsletters (unsubscribe anytime).</p>
+        </form>
+        <div id="formFeedback" style="margin-top: 1rem; font-weight: 500;"></div>
+      </div>
+    </div>
+
+    <!-- additional earth connection: google maps like area & more context (no actual map, but descriptive) -->
+    <div style="background: #FDF1E2; border-radius: 28px; padding: 1.8rem; margin: 1rem 0 3rem; text-align: center;">
+      <i class="fas fa-tree" style="font-size: 2rem; color:#D99E3E;"></i>
+      <h3 style="margin: 0.5rem 0 0.25rem;">Visit our demonstration gardens</h3>
+      <p style="max-width: 700px; margin: 0 auto;">Open every first Saturday for self-guided tours & herbal tea tastings. Group workshops run April–October. Wheelchair accessible paths, children’s discovery corner, and seasonal plant sales. Reach out to book a private group (max 15).</p>
+      <div style="margin-top: 1rem;"><i class="fas fa-clock"></i> Guided tours: 10am & 1pm | Free entry, donations support community compost program.</div>
+    </div>
+
+    <!-- Frequently asked questions / contact FAQ - adds unique value -->
+    <div style="margin: 2rem 0 3rem;">
+      <h2 class="section-title" style="font-size: 1.8rem;">🍃 Before You Dig — Quick Answers</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap: 1.5rem; margin-top: 1.5rem;">
+        <div style="background: #FFF9EF; border-radius: 24px; padding: 1.2rem;">
+          <i class="fas fa-trowel" style="font-size: 1.6rem; color:#E9B35F;"></i>
+          <h3 style="margin: 0.5rem 0;">Soil testing?</h3>
+          <p>We offer affordable pH and texture analysis for local gardeners. Bring a sample to our Saturday clinics or email us for DIY methods.</p>
+        </div>
+        <div style="background: #FFF9EF; border-radius: 24px; padding: 1.2rem;">
+          <i class="fas fa-hand-holding-heart"></i>
+          <h3 style="margin: 0.5rem 0;">Volunteer program</h3>
+          <p>Join our "Root Crew" — help with compost, seed saving, and harvests. Contact us for the application form and orientation dates.</p>
+        </div>
+        <div style="background: #FFF9EF; border-radius: 24px; padding: 1.2rem;">
+          <i class="fas fa-shipping-fast"></i>
+          <h3 style="margin: 0.5rem 0;">Seed & plant shipping?</h3>
+          <p>We ship heirloom seeds across the US (except restricted zones). Live plants available for local pickup. Check online shop via our newsletter.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <div class="footer-info">
+      <h4>Qorina Leaf Serenity</h4>
+      <p><i class="fas fa-map-pin"></i> 142 Evergreen Meadow Lane, Willow Dale, CA 93923</p>
+      <p><i class="fas fa-phone"></i> +1 (831) 277-9342</p>
+      <p><i class="fas fa-seedling"></i> Cultivating harmony since 2010</p>
+    </div>
+    <div>
+      <img src="https://picsum.photos/id/127/100/100" style="border-radius: 60px; width: 80px; height: 80px; object-fit: cover; border: 2px solid #E9B35F;" alt="leaf icon">
+    </div>
+  </div>
+  <div class="copyright container">
+    <p>© 2025 Qorina Leaf Serenity — rooted in brown earth, blooming with golden wisdom. Every connection nurtures community.</p>
+  </div>
+</footer>
+
+<script>
+  // simple client-side form handling to simulate submission + feedback (no actual backend, but friendly message)
+  const form = document.getElementById('contactForm');
+  const feedbackDiv = document.getElementById('formFeedback');
+  if(form) {
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      if(!name || !email || !message) {
+        feedbackDiv.innerHTML = '<span style="color:#B85C1A;"><i class="fas fa-exclamation-triangle"></i> Please fill in all required fields (name, email, message).</span>';
+        return;
+      }
+      if(!email.includes('@') || !email.includes('.')) {
+        feedbackDiv.innerHTML = '<span style="color:#B85C1A;"><i class="fas fa-envelope-open-text"></i> Please provide a valid email address.</span>';
+        return;
+      }
+      // success simulation
+      feedbackDiv.innerHTML = '<span style="color:#2F6B47;"><i class="fas fa-check-circle"></i> Thank you ' + escapeHtml(name) + '! Your message has been planted in our garden mailbox. We’ll reply within 2–3 days. Happy growing 🌱</span>';
+      form.reset();
+      setTimeout(() => {
+        feedbackDiv.innerHTML = '';
+      }, 6000);
+    });
+  }
+  function escapeHtml(str) {
+    if(!str) return '';
+    return str.replace(/[&<>]/g, function(m) {
+      if(m === '&') return '&amp;';
+      if(m === '<') return '&lt;';
+      if(m === '>') return '&gt;';
+      return m;
+    });
+  }
+</script>
+</body>
+</html>
